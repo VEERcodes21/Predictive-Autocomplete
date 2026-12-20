@@ -6,4 +6,5 @@ bin/
 *.class
 
 # VS Code settings
-.vscode/
+.vscode/*
+!.vscode/settings.json
