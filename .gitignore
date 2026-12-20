@@ -1,0 +1,9 @@
+# MySQL credentials
+db.properties
+
+# Java compiled files
+bin/
+*.class
+
+# VS Code settings
+.vscode/
